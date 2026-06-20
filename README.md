@@ -60,4 +60,3 @@ npm run dev
 ## Autor
 
 Lucas Barcos
-# catalogo-react-spa-typescript
